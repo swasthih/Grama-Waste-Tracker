@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Grama Waste Tracker</string>
+
+    <!-- Splash -->
+    <string name="select_language">Select Language / ಭಾಷೆ ಆರಿಸಿ</string>
+
+    <!-- Home -->
+    <string name="kachara_gaadi">Kachara Gaadi (Collection Tractor)</string>
+    <string name="tractor_active">🟢 Active – On the way!</string>
+    <string name="tractor_not_active">🔴 Tractor not active today</string>
+    <string name="eta_label">Estimated Arrival:</string>
+    <string name="loading">Loading…</string>
+    <string name="pending_blackspots">Pending Blackspots</string>
+    <string name="schedule_label">Collection Days</string>
+    <string name="default_schedule">Mon · Wed · Fri\n7:00 AM – 9:00 AM</string>
+    <string name="tips_title">♻️ Swachh Bharat Tips</string>
+    <string name="tip_1">• Keep two bins: Dry (blue) and Wet (green)</string>
+    <string name="tip_2">• Hand waste only when tractor arrives</string>
+    <string name="tip_3">• Report dumping spots using the Blackspot tab</string>
+
+    <!-- Map -->
+    <string name="live_tracking">Live Tractor Map</string>
+
+    <!-- Blackspot -->
+    <string name="report_blackspot_title">Report Illegal Dumping</string>
+    <string name="take_photo">📷 Camera</string>
+    <string name="choose_gallery">🖼️ Gallery</string>
+    <string name="fetching_location">Fetching GPS location…</string>
+    <string name="location_fetched">📍 %.4f, %.4f</string>
+    <string name="location_not_available">Location not available</string>
+    <string name="description_hint">Describe the dumping spot *</string>
+    <string name="your_name_hint">Your name (optional)</string>
+    <string name="phone_hint">Phone number (optional)</string>
+    <string name="submit_report">Submit Report to Panchayat</string>
+    <string name="report_submitted">✅ Report submitted! Panchayat has been notified.</string>
+    <string name="field_required">This field is required</string>
+    <string name="waiting_for_location">Please wait for GPS location</string>
+
+    <!-- Guide -->
+    <string name="all">All</string>
+    <string name="dry">Dry</string>
+    <string name="wet">Wet</string>
+    <string name="hazardous">⚠️ Hazard</string>
+
+    <!-- Notifications -->
+    <string name="tractor_nearby_title">🚛 Kachara Gaadi is nearby!</string>
+    <string name="tractor_nearby_message">The tractor will reach your door in about %d min. Please keep your waste ready.</string>
+    <string name="tracking_tractor">Monitoring tractor location…</string>
+
+    <!-- ETA -->
+    <string name="arriving_now">Arriving now</string>
+    <string name="minute">min</string>
+    <string name="minutes">min</string>
+
+    <!-- Nav labels -->
+    <string name="nav_home">Home</string>
+    <string name="nav_map">Live Map</string>
+    <string name="nav_blackspot">Report</string>
+    <string name="nav_guide">Guide</string>
+
+</resources>

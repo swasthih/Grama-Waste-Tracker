@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_dark">#1B5E20</color>
+    <color name="green_light">#A5D6A7</color>
+    <color name="green_primary">#2E7D32</color>
+    <color name="grey">#9E9E9E</color>
+    <color name="nav_item_color">#2E7D32</color>
+    <color name="orange_accent">#FF6B35</color>
+    <color name="red_error">#D32F2F</color>
+    <string name="all">All</string>
+    <string name="app_name">Grama Waste Tracker</string>
+    <string name="arriving_now">Arriving now</string>
+    <string name="choose_gallery">🖼️ Gallery</string>
+    <string name="default_schedule">Mon · Wed · Fri\n7:00 AM – 9:00 AM</string>
+    <string name="description_hint">Describe the dumping spot *</string>
+    <string name="dry">Dry</string>
+    <string name="eta_label">Estimated Arrival:</string>
+    <string name="fetching_location">Fetching GPS location…</string>
+    <string name="field_required">This field is required</string>
+    <string name="gcm_defaultSenderId" translatable="false">294493641500</string>
+    <string name="google_api_key" translatable="false">AIzaSyB8UrAdjzmTucR2skgHmZX_Im8VO-qL4og</string>
+    <string name="google_app_id" translatable="false">1:294493641500:android:206abacba01e07ee3c38d9</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyB8UrAdjzmTucR2skgHmZX_Im8VO-qL4og</string>
+    <string name="google_storage_bucket" translatable="false">gramawastetracker-53290.firebasestorage.app</string>
+    <string name="hazardous">⚠️ Hazard</string>
+    <string name="kachara_gaadi">Kachara Gaadi (Collection Tractor)</string>
+    <string name="live_tracking">Live Tractor Map</string>
+    <string name="loading">Loading…</string>
+    <string name="location_fetched">📍 %.4f, %.4f</string>
+    <string name="location_not_available">Location not available</string>
+    <string name="minute">min</string>
+    <string name="minutes">min</string>
+    <string name="nav_blackspot">Report</string>
+    <string name="nav_guide">Guide</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_map">Live Map</string>
+    <string name="pending_blackspots">Pending Blackspots</string>
+    <string name="phone_hint">Phone number (optional)</string>
+    <string name="project_id" translatable="false">gramawastetracker-53290</string>
+    <string name="report_blackspot_title">Report Illegal Dumping</string>
+    <string name="report_submitted">✅ Report submitted! Panchayat has been notified.</string>
+    <string name="schedule_label">Collection Days</string>
+    <string name="select_language">Select Language / ಭಾಷೆ ಆರಿಸಿ</string>
+    <string name="submit_report">Submit Report to Panchayat</string>
+    <string name="take_photo">📷 Camera</string>
+    <string name="tip_1">• Keep two bins: Dry (blue) and Wet (green)</string>
+    <string name="tip_2">• Hand waste only when tractor arrives</string>
+    <string name="tip_3">• Report dumping spots using the Blackspot tab</string>
+    <string name="tips_title">♻️ Swachh Bharat Tips</string>
+    <string name="tracking_tractor">Monitoring tractor location…</string>
+    <string name="tractor_active">🟢 Active – On the way!</string>
+    <string name="tractor_nearby_message">The tractor will reach your door in about %d min. Please keep your waste ready.</string>
+    <string name="tractor_nearby_title">🚛 Kachara Gaadi is nearby!</string>
+    <string name="tractor_not_active">🔴 Tractor not active today</string>
+    <string name="waiting_for_location">Please wait for GPS location</string>
+    <string name="wet">Wet</string>
+    <string name="your_name_hint">Your name (optional)</string>
+    <style name="Theme.GramaWaste" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/green_primary</item>
+        <item name="colorPrimaryVariant">@color/green_dark</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/orange_accent</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="android:statusBarColor">@color/green_dark</item>
+    </style>
+    <style name="Theme.GramaWaste.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/green_primary</item>
+        <item name="android:statusBarColor">@color/green_dark</item>
+    </style>
+</resources>

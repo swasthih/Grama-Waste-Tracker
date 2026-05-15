@@ -1,0 +1,3 @@
+com.gramawaste.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">ಗ್ರಾಮ ತ್ಯಾಜ್ಯ ಟ್ರ್ಯಾಕರ್</string>
+
+    <!-- Splash -->
+    <string name="select_language">ಭಾಷೆ ಆರಿಸಿ</string>
+
+    <!-- Home -->
+    <string name="kachara_gaadi">ಕಚ್ಚರ ಗಾಡಿ (ಸಂಗ್ರಹ ಟ್ರ್ಯಾಕ್ಟರ್)</string>
+    <string name="tractor_active">🟢 ಸಕ್ರಿಯ – ದಾರಿಯಲ್ಲಿದೆ!</string>
+    <string name="tractor_not_active">🔴 ಇಂದು ಟ್ರ್ಯಾಕ್ಟರ್ ಇಲ್ಲ</string>
+    <string name="eta_label">ಅಂದಾಜು ಆಗಮನ:</string>
+    <string name="loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="pending_blackspots">ಬಾಕಿ ಅಕ್ರಮ ಡಂಪಿಂಗ್</string>
+    <string name="schedule_label">ಸಂಗ್ರಹ ದಿನಗಳು</string>
+    <string name="default_schedule">ಸೋಮ · ಬುಧ · ಶುಕ್ರ\nಬೆಳಿಗ್ಗೆ 7:00 – 9:00</string>
+    <string name="tips_title">♻️ ಸ್ವಚ್ಛ ಭಾರತ ಸಲಹೆಗಳು</string>
+    <string name="tip_1">• ಎರಡು ಡಬ್ಬ ಇಟ್ಟುಕೊಳ್ಳಿ: ಒಣ (ನೀಲಿ) ಮತ್ತು ಆರ್ದ್ರ (ಹಸಿರು)</string>
+    <string name="tip_2">• ಟ್ರ್ಯಾಕ್ಟರ್ ಬಂದಾಗ ಮಾತ್ರ ತ್ಯಾಜ್ಯ ಕೊಡಿ</string>
+    <string name="tip_3">• ಅಕ್ರಮ ಡಂಪಿಂಗ್ ಅನ್ನು ರಿಪೋರ್ಟ್ ಟ್ಯಾಬ್ ಮೂಲಕ ವರದಿ ಮಾಡಿ</string>
+
+    <!-- Map -->
+    <string name="live_tracking">ನೇರ ಟ್ರ್ಯಾಕ್ಟರ್ ನಕ್ಷೆ</string>
+
+    <!-- Blackspot -->
+    <string name="report_blackspot_title">ಅಕ್ರಮ ಕಸ ಹಾಕುವಿಕೆ ವರದಿ ಮಾಡಿ</string>
+    <string name="take_photo">📷 ಕ್ಯಾಮೆರಾ</string>
+    <string name="choose_gallery">🖼️ ಗ್ಯಾಲರಿ</string>
+    <string name="fetching_location">GPS ಸ್ಥಳ ಪಡೆಯಲಾಗುತ್ತಿದೆ…</string>
+    <string name="location_fetched">📍 %.4f, %.4f</string>
+    <string name="location_not_available">ಸ್ಥಳ ಲಭ್ಯವಿಲ್ಲ</string>
+    <string name="description_hint">ಕಸ ಹಾಕಿದ ಸ್ಥಳ ವಿವರಿಸಿ *</string>
+    <string name="your_name_hint">ನಿಮ್ಮ ಹೆಸರು (ಐಚ್ಛಿಕ)</string>
+    <string name="phone_hint">ಫೋನ್ ನಂಬರ್ (ಐಚ್ಛಿಕ)</string>
+    <string name="submit_report">ಗ್ರಾಮ ಪಂಚಾಯತಿಗೆ ವರದಿ ಸಲ್ಲಿಸಿ</string>
+    <string name="report_submitted">✅ ವರದಿ ಸಲ್ಲಿಸಲಾಗಿದೆ! ಪಂಚಾಯತಿಗೆ ತಿಳಿಸಲಾಗಿದೆ.</string>
+    <string name="field_required">ಈ ಕ್ಷೇತ್ರ ಅಗತ್ಯ</string>
+    <string name="waiting_for_location">GPS ಸ್ಥಳಕ್ಕಾಗಿ ಕಾಯಿರಿ</string>
+
+    <!-- Guide -->
+    <string name="all">ಎಲ್ಲ</string>
+    <string name="dry">ಒಣ</string>
+    <string name="wet">ಆರ್ದ್ರ</string>
+    <string name="hazardous">⚠️ ಅಪಾಯ</string>
+
+    <!-- Notifications -->
+    <string name="tractor_nearby_title">🚛 ಕಚ್ಚರ ಗಾಡಿ ಹತ್ತಿರದಲ್ಲಿದೆ!</string>
+    <string name="tractor_nearby_message">ಸುಮಾರು %d ನಿಮಿಷಗಳಲ್ಲಿ ಟ್ರ್ಯಾಕ್ಟರ್ ಬರಲಿದೆ. ತ್ಯಾಜ್ಯ ಸಿದ್ಧಪಡಿಸಿ.</string>
+    <string name="tracking_tractor">ಟ್ರ್ಯಾಕ್ಟರ್ ಸ್ಥಳ ಮೇಲ್ವಿಚಾರಣೆ…</string>
+
+    <!-- ETA -->
+    <string name="arriving_now">ಈಗ ಬರುತ್ತಿದೆ</string>
+    <string name="minute">ನಿಮಿಷ</string>   <!-- ✅ added -->
+    <string name="minutes">ನಿಮಿಷ</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">ಮುಖಪುಟ</string>
+    <string name="nav_map">ನೇರ ನಕ್ಷೆ</string>
+    <string name="nav_blackspot">ವರದಿ</string>
+    <string name="nav_guide">ಮಾರ್ಗದರ್ಶಿ</string>
+
+</resources>
